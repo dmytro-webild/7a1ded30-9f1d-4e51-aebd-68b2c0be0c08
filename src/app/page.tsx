@@ -65,17 +65,17 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "hero-carousel-1",          videoSrc: "http://img.b2bpic.net/free-photo/african-people-getting-some-street-food_23-2149004367.jpg",          imageAlt: "Traditional Fufu pounding",          imageSrc: "http://img.b2bpic.net/free-photo/african-people-getting-some-street-food_23-2149004367.jpg"},
+          id: "hero-carousel-1",          videoSrc: "http://img.b2bpic.net/free-photo/african-people-getting-some-street-food_23-2149004367.jpg?_wi=1",          imageAlt: "Traditional Fufu pounding",          imageSrc: "http://img.b2bpic.net/free-photo/african-people-getting-some-street-food_23-2149004367.jpg?_wi=2"},
         {
-          id: "hero-carousel-2",          videoSrc: "http://img.b2bpic.net/free-photo/photorealistic-wild-tuna-day-celebration_23-2151307874.jpg",          imageAlt: "Fresh Tilapia grilling",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wild-tuna-day-celebration_23-2151307874.jpg"},
+          id: "hero-carousel-2",          videoSrc: "http://img.b2bpic.net/free-photo/photorealistic-wild-tuna-day-celebration_23-2151307874.jpg?_wi=1",          imageAlt: "Fresh Tilapia grilling",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wild-tuna-day-celebration_23-2151307874.jpg?_wi=2"},
         {
-          id: "hero-carousel-3",          videoSrc: "http://img.b2bpic.net/free-photo/portrait-woman-with-delicious-dish-poutine_23-2149486061.jpg",          imageAlt: "Palm nut soup pouring",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-with-delicious-dish-poutine_23-2149486061.jpg"},
+          id: "hero-carousel-3",          videoSrc: "http://img.b2bpic.net/free-photo/portrait-woman-with-delicious-dish-poutine_23-2149486061.jpg?_wi=1",          imageAlt: "Palm nut soup pouring",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-with-delicious-dish-poutine_23-2149486061.jpg?_wi=2"},
         {
-          id: "hero-carousel-4",          videoSrc: "http://img.b2bpic.net/free-photo/tables-chairs-restaurant_1339-2605.jpg",          imageAlt: "Warm open-air restaurant seating",          imageSrc: "http://img.b2bpic.net/free-photo/tables-chairs-restaurant_1339-2605.jpg"},
+          id: "hero-carousel-4",          videoSrc: "http://img.b2bpic.net/free-photo/tables-chairs-restaurant_1339-2605.jpg?_wi=1",          imageAlt: "Warm open-air restaurant seating",          imageSrc: "http://img.b2bpic.net/free-photo/tables-chairs-restaurant_1339-2605.jpg?_wi=2"},
         {
-          id: "hero-carousel-5",          videoSrc: "http://img.b2bpic.net/free-photo/medium-shot-family-sitting-table_23-2149160266.jpg",          imageAlt: "Family dining in a traditional setting",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-family-sitting-table_23-2149160266.jpg"},
+          id: "hero-carousel-5",          videoSrc: "http://img.b2bpic.net/free-photo/medium-shot-family-sitting-table_23-2149160266.jpg?_wi=1",          imageAlt: "Family dining in a traditional setting",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-family-sitting-table_23-2149160266.jpg?_wi=2"},
         {
-          id: "hero-carousel-6",          videoSrc: "http://img.b2bpic.net/free-photo/traditional-indian-dish-with-rice-chicken-close-up_23-2148294955.jpg",          imageAlt: "Delicious Jollof rice and chicken",          imageSrc: "http://img.b2bpic.net/free-photo/traditional-indian-dish-with-rice-chicken-close-up_23-2148294955.jpg"},
+          id: "hero-carousel-6",          videoSrc: "http://img.b2bpic.net/free-photo/traditional-indian-dish-with-rice-chicken-close-up_23-2148294955.jpg?_wi=1",          imageAlt: "Delicious Jollof rice and chicken",          imageSrc: "http://img.b2bpic.net/free-photo/traditional-indian-dish-with-rice-chicken-close-up_23-2148294955.jpg?_wi=2"},
       ]}
       autoPlay={true}
       autoPlayInterval={5000}
